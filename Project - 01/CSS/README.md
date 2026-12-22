@@ -52,25 +52,23 @@ Project-01/
 
 ## 🖥️ Output Screenshots
 
-Screenshots of the completed website will be added here.
+
+
 
 ### Homepage![alt text]  
-(../assets/Home-page.png)
+![Home page](../assets/Home-page.png)
 
 ### Top Categories
-(../assets/top-catagory.png)
+![Top catagories](../assets/top-catagory.png)
 
-### Milkshake Section
-(<../assets/Top-Milk Shakes.png>)
+### Milkshake Section 
+![Milkshake section](<../assets/Top-Milk Shakes.png>)
 
-### Latest Blog & Footer
-(../assets/Blogs.png)
-(../assets/Footer.png)
+### Latest Blog & Footer 
+![Blog](../assets/Blogs.png) 
+![Footer](../assets/Footer.png)
 
-## 🎥 Project Demo Video
-
-A video demonstration of the Coffee Shop Website will be uploaded here.
-
+## 🎥 Project Demo Video  
 <video controls src="../assets/Coffee.mp4" title="Coffee"></video>
 
 ## 🚀 How to Run the Project
